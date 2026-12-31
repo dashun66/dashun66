@@ -32,7 +32,6 @@ Previously: Huawei 2012 Labs (Image Research) and UNISOC (Multimedia Research In
 | Publication No. | Title | Granted | Role |
 |---|---|---|---|
 | [CN114511487B](https://patents.google.com/patent/CN114511487B/zh) | Image fusion method and apparatus, computer-readable storage medium, terminal | 2025-06-13 | **1st inventor** |
-| [CN109003249B](https://patents.google.com/patent/CN109003249B/zh) | Method and apparatus for enhancing image details, and terminal | — | **1st inventor** |
 | [CN114399455B](https://patents.google.com/patent/CN114399455B/zh) | Image processing method, apparatus, electronic device, storage medium and program product | 2025-09-12 | 2nd inventor |
 | [CN114359915B](https://patents.google.com/patent/CN114359915B/zh) | Image processing method, apparatus and readable storage medium | 2025-09-05 | 2nd inventor |
 | [CN115115562B](https://patents.google.com/patent/CN115115562B/zh) | Image fusion method and apparatus | 2025-06-03 | 2nd inventor |
